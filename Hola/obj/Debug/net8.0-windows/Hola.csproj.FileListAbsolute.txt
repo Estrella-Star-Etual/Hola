@@ -1,0 +1,16 @@
+C:\Estrella\Hola\Hola\bin\Debug\net8.0-windows\Hola.exe
+C:\Estrella\Hola\Hola\bin\Debug\net8.0-windows\Hola.deps.json
+C:\Estrella\Hola\Hola\bin\Debug\net8.0-windows\Hola.runtimeconfig.json
+C:\Estrella\Hola\Hola\bin\Debug\net8.0-windows\Hola.dll
+C:\Estrella\Hola\Hola\bin\Debug\net8.0-windows\Hola.pdb
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.Form1.resources
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.csproj.GenerateResource.cache
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.AssemblyInfoInputs.cache
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.AssemblyInfo.cs
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.csproj.CoreCompileInputs.cache
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.dll
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\refint\Hola.dll
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.pdb
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\Hola.genruntimeconfig.cache
+C:\Estrella\Hola\Hola\obj\Debug\net8.0-windows\ref\Hola.dll
